@@ -9,6 +9,10 @@ NexusTask is a modern **MERN Stack** application designed to streamline team col
   <img src="./screenshots/dashboard.png" width="700"/>
 </p>
 
+<p align="center">
+  <img src="./screenshots/dashboard1.png" width="700"/>
+</p>
+
 ## ✨ Key Features
 
 * **🔐 Role-Based Authentication**
